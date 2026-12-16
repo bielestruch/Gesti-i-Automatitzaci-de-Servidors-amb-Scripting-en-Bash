@@ -1,0 +1,1 @@
+# Gesti-i-Automatitzaci-de-Servidors-amb-Scripting-en-Bash
